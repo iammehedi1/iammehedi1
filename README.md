@@ -24,7 +24,7 @@ The tools below come out of that work. Each one runs against real WordPress, Woo
 
 ## Labs and case studies
 
-- [WordPress Incident Lab](https://github.com/iammehedi1/wp-incident-lab): WordPress outages reproduced in CI under k6 load (PHP-FPM pool saturation, InnoDB row lock waits), with the logs an engineer would read and the fix verified under load. [Incident console](https://iammehedi1.github.io/wp-incident-lab/)
+- [WordPress Incident Lab](https://github.com/iammehedi1/wp-incident-lab): Five WordPress outages reproduced in CI under k6 load (PHP-FPM pool saturation, InnoDB row lock waits, a hung partner API, a PHP memory fatal, autoload bloat), with the logs an engineer would read and the fix verified under load. [Incident console](https://iammehedi1.github.io/wp-incident-lab/)
 - [WooCommerce Performance Case Study](https://github.com/iammehedi1/woocommerce-performance-case-study): a mobile variable-product page measured before and after a small mu-plugin, with Lighthouse CI medians and the parts that did not improve. [Case study](https://iammehedi1.github.io/woocommerce-performance-case-study/)
 - [WordPress VPS Blueprint](https://github.com/iammehedi1/wordpress-vps-blueprint): Ansible for isolated WordPress sites on Ubuntu 24.04 (nginx, a PHP-FPM pool per site, MariaDB, backups with a tested restore). [Walkthrough](https://iammehedi1.github.io/wordpress-vps-blueprint/)
 - [Incident Timeline](https://github.com/iammehedi1/incident-timeline): turns timestamped log evidence into customer updates and blameless postmortems. [Demo](https://iammehedi1.github.io/incident-timeline/)
